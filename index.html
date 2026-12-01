@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InterviewMirror: practise recorded video interviews</title>
+<meta name="description" content="For early-career applicants with a one-way video interview. Answer on camera against a timer, see what to fix and try again.">
+<meta name="theme-color" content="#f7f8fc">
+<link rel="icon" href="icon.svg">
+<style>
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--ink:#171a2b;--soft:#5a6076;--line:#dfe2ee;--main:#4338ca}
+*{box-sizing:border-box}
+body{margin:0;font:1.0625rem/1.5 Figtree,system-ui,sans-serif;color:var(--ink);background:#f7f8fc}
+header,main,footer{max-width:1000px;margin:auto;padding-inline:20px}
+header{padding-block:18px}
+h1,h2,p,ol{margin:0}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.2rem}
+.hero{padding-block:clamp(16px,5vw,56px) clamp(36px,6vw,64px)}
+h1{font-size:clamp(2.1rem,6.5vw,3.8rem);line-height:1.06;letter-spacing:-.02em;font-weight:700;max-width:17ch;text-wrap:balance}
+.who{font-size:1.15rem;max-width:44ch;margin-block:18px 26px}
+.button{display:inline-block;padding:15px 26px;border-radius:14px;background:var(--main);color:#fff;font-weight:600;font-size:1.1rem;text-align:center;text-decoration:none}
+.button:hover{background:#3730a3}
+.button:focus-visible{outline:3px solid var(--main);outline-offset:3px}
+.need{color:var(--soft);font-size:.95rem;margin-top:12px}
+section{display:grid;gap:14px 40px;padding-block:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+h2{font-size:1.35rem;line-height:1.2}
+.problem{font-size:1.15rem;max-width:52ch}
+ol{padding:0;list-style:none;display:grid;gap:20px;max-width:56ch}
+li b{display:block}
+li span{color:var(--soft)}
+footer{padding-block:24px 36px;color:var(--soft);font-size:.9rem}
+@media(min-width:720px){section{grid-template-columns:1fr 2fr}}
+@media(max-width:480px){.button{display:block}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="icon.svg" alt="" width="36" height="36">InterviewMirror</div></header>
+<main>
+<div class="hero">
+<h1>Practise your recorded video interview.</h1>
+<p class="who">For early-career job applicants with a one-way video interview in the next few days, or who want to build the skill.</p>
+<a class="button" href="https://jogindersingh149.github.io/ai-product-hackday/">Open InterviewMirror</a>
+<p class="need">You need a camera and a microphone.</p>
+</div>
+<section aria-labelledby="problem">
+<h2 id="problem">The problem</h2>
+<p class="problem">Talking to a camera against a timer feels awkward. You ramble or freeze, struggle for examples, and don’t know whether your answer was any good.</p>
+</section>
+<section aria-labelledby="does">
+<h2 id="does">What it does</h2>
+<ol role="list">
+<li><b>Rehearse the real format</b><span>Choose common interview questions and answer them on camera, against a timer.</span></li>
+<li><b>Know what to fix in each answer</b><span>Get scores and feedback tied to your own words.</span></li>
+<li><b>Retry and compare</b><span>Try any answer again. Sign in to see your past runs later.</span></li>
+</ol>
+</section>
+</main>
+<footer>For practice. Scores do not predict whether you will be hired.</footer>
+</body>
+</html>
